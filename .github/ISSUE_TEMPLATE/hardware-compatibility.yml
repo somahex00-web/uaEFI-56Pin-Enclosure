@@ -1,0 +1,38 @@
+name: Hardware compatibility report
+description: Report a compatibility result for an enclosure, board, or connector.
+title: "[Compatibility]: "
+labels:
+  - compatibility
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include personal information, payment details, vehicle identifiers, or other private data.
+  - type: input
+    id: adapter_revision
+    attributes:
+      label: Adapter PCB revision
+      placeholder: V2.1
+    validations:
+      required: true
+  - type: input
+    id: enclosure
+    attributes:
+      label: Enclosure description
+      description: Share a public product/model reference if available; do not post private order information.
+    validations:
+      required: true
+  - type: input
+    id: connector
+    attributes:
+      label: Mounting connector approach
+      placeholder: Straight Molex or 2.54 mm pin headers
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Compatibility result
+      description: Include fitment details, what you verified, and any limitations observed.
+    validations:
+      required: true

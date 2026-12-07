@@ -1,0 +1,27 @@
+name: Assembly feedback
+description: Share feedback about assembly, fitment, or documentation.
+title: "[Assembly feedback]: "
+labels:
+  - documentation
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include personal information, payment details, or other private data.
+  - type: dropdown
+    id: mounting
+    attributes:
+      label: Mounting approach
+      options:
+        - Straight Molex connectors
+        - 2.54 mm pin headers
+        - Not applicable
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback
+      description: Describe the assembly step or documentation that could be improved.
+    validations:
+      required: true
