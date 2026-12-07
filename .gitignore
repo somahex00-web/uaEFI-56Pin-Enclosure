@@ -1,0 +1,20 @@
+# Private manufacturing and fabrication outputs
+*.gbr
+*.ger
+*.gerber
+*.drl
+*.xln
+*.zip
+/agents.readme
+/payship link to purchase.txt
+/Graphical_pinout_V2.1.png
+/IMG-*.jpeg
+/IMG*.jpg
+/VID-*.mp4
+/uaefi56pin_molex_list.pdf
+/uaEFI_56Pin_adapter_V2.1_PCB.png
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+.vscode/
