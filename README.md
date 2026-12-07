@@ -88,7 +88,7 @@ See [limitations](docs/limitations.md) and the [electrical connection notes](doc
 
 ## Getting the Gerber files
 
-The Gerber manufacturing files are distributed separately through Payhip using a **Pay What You Want – €0+** model. Choose your contribution during checkout. Payhip processes checkout and automatically delivers the digital product after checkout.
+The Gerber manufacturing files are distributed separately through Payhip using a **Pay What You Want – €5+** model. Choose your contribution during checkout. Payhip processes checkout and automatically delivers the digital product after checkout.
 
 [Get the Gerber files – Pay What You Want](https://payhip.com/b/hWNmM)
 
