@@ -18,7 +18,7 @@ The supplied photos document connector positioning on prototype boards. See the 
 ## 1. Prepare and inspect the enclosure
 
 1. Confirm that the enclosure and 56-pin connector mechanically match the adapter board before soldering.
-2. Identify connector orientation from the [V2.1 graphical pinout](../assets/diagrams/graphical-pinout-v2.1.png); its latch is at the top.
+2. Identify connector orientation from the [V2.3 wiring schematic](../assets/diagrams/56Pin_wiring_schematic_V2.3.pdf); its latch is at the top.
 3. Plan the side route for the optional USB cable and, for ETB installations, the additional external cable. The supplied documentation does not specify hole dimensions or machining tolerances; determine these from the actual enclosure and provide suitable protection from sharp edges.
 
 ## 2. Prepare the adapter PCB
