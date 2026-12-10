@@ -108,7 +108,8 @@ h1 span, h2 span { color: var(--cyan); }
 
 .pinout-section { padding-block: 100px; }
 .pinout-image { position: relative; display: block; padding: 9px; border: 1px solid var(--line); background: #070d10; }
-.pinout-image img { width: 100%; }
+.pinout-image img, .pinout-image iframe { width: 100%; }
+.pinout-image iframe { display: block; height: 720px; border: 0; background: #fff; }
 .pinout-image > span { position: absolute; right: 20px; bottom: 18px; padding: 8px 11px; background: rgba(7, 13, 16, .92); color: var(--cyan); font-family: var(--mono); font-size: 9px; letter-spacing: .09em; }
 .pinout-warning { margin: 18px 0 0; padding: 14px 17px; border-left: 2px solid var(--cyan); background: var(--surface); color: #bac6c9; font-size: 12px; }
 .pinout-warning a { color: var(--cyan); }

@@ -3,8 +3,7 @@
 The repository includes reference images and documentation, not the manufacturing source files.
 
 - Adapter PCB revision: V2.1.
-- [Supplied V2.1 PCB rendering](../assets/images/adapter-pcb-v2.1.png)
-- [Supplied graphical pinout](../assets/diagrams/graphical-pinout-v2.1.png)
+- [Supplied V2.3 wiring schematic](../assets/diagrams/56Pin_wiring_schematic_V2.3.pdf)
 - [Connector parts list](../docs/references/molex-connector-parts-list.pdf)
 
 Gerber manufacturing files are distributed separately through the [Payhip product page](https://payhip.com/b/hWNmM), using a Pay What You Want model.

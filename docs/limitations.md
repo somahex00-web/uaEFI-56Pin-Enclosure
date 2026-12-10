@@ -6,7 +6,7 @@ Review these limitations before building or using the enclosure adaptation.
 
 - Adapter PCB revision V2.1 does **not** route **INJ5** or **IGN5** to the main 56-pin enclosure connector. Applications requiring either output through that connector are not supported by this configuration.
 - An Electronic Throttle Body (ETB) requires an additional cable to exit the enclosure. The required ETB pin mapping and external connector are not specified in the supplied project materials; verify them against the actual board and applicable uaEFI documentation.
-- The supplied graphical pinout defines the main connector orientation, pin numbers, and labels. It does not verify every internal pad-to-signal relationship.
+- The supplied V2.3 wiring schematic defines the main connector orientation, pin numbers, and labels. It does not verify every internal pad-to-signal relationship.
 - The original USB connector does not fit inside the enclosure. USB access requires a short cable soldered directly to the PCB USB pins and routed through the enclosure side.
 
 ## Connector and current considerations

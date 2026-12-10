@@ -79,6 +79,6 @@ For Electronic Throttle Body installations, an additional cable must exit the en
 
 1. Check connector alignment, board clearance, and cover fit.
 2. Inspect solder joints, exposed conductors, and all cable exits.
-3. Verify intended signal paths against the [electrical connection notes](electrical-connections.md) and the graphical pinout.
+3. Verify intended signal paths against the [electrical connection notes](electrical-connections.md) and the [V2.3 wiring schematic](../assets/diagrams/56Pin_wiring_schematic_V2.3.pdf).
 4. Confirm the application does not depend on INJ5 or IGN5 at the main 56-pin connector.
 5. Do not apply power until all wiring has been independently checked.

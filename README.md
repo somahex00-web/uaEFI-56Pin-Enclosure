@@ -22,7 +22,7 @@ The goal is a clean, reproducible, and comparatively affordable enclosure option
 - Custom adapter PCB, currently revision V2.1.
 - Two mounting approaches: straight Molex connectors or 2.54 mm pin headers.
 - Additional internal signal connections for system-specific wiring.
-- Photographs, a graphical pinout, and a functional demonstration video.
+- Photographs, a schematic wiring diagram pdf, and a functional demonstration video.
 
 ## Project media
 
@@ -47,11 +47,11 @@ The video demonstrates the functionality of the finished solution; it is not an 
 
 If embedded playback is unavailable in your browser, [download the original MP4](assets/video/functionality-demo.mp4).
 
-### Graphical pinout
+### V2.3 wiring schematic
 
-The supplied V2.1 graphical pinout is the reference for main-connector pin numbering and signal assignments. Do not infer assignments from photographs.
+The supplied V2.3 wiring schematic pdf is the reference for main-connector pin numbering and signal assignments. Do not infer assignments from photographs.
 
-![V2.1 graphical pinout for the 56-pin ECU connector](assets/diagrams/graphical-pinout-v2.1.png)
+[Open the V2.3 wiring schematic PDF](assets/diagrams/56Pin_wiring_schematic_V2.3.pdf)
 
 ## Technical overview
 
@@ -60,7 +60,7 @@ The supplied V2.1 graphical pinout is the reference for main-connector pin numbe
 | Intended ECU | RusEFI uaEFI |
 | Enclosure interface | 56-pin automotive ECU connector |
 | Adapter PCB revision | V2.1 |
-| Main connector orientation | Refer to the graphical pinout; latch at the top |
+| Main connector orientation | Refer to the wiring schematic; latch at the top |
 | Mounting options | Straight Molex connectors or 2.54 mm male/female pin headers |
 | Internal connections | CANH, CANL, C9 – Button3, GNDA, DC1+, DC1, DC2+, DC2 |
 | Manufacturing files | Distributed separately through the Payhip product page |
@@ -101,8 +101,6 @@ Digital product only. No physical PCB, enclosure, or ECU is included. Gerber or 
 
 Issue templates are provided in [`.github/ISSUE_TEMPLATE`](.github/ISSUE_TEMPLATE). Do not post private information, payment details, or personal data in public discussions or issues.
 
-The optional private contact form on the [project website](index.html) is not active until a Formspree endpoint is configured. No personal email address is published in the website source.
-
 ## Design files and license
 
 The hardware design files are not currently released under an open-source license. Reproduction or redistribution of the adapter design requires the author's permission. The Gerber files are supplied separately through Payhip and are not included here.
@@ -111,8 +109,8 @@ The uaEFI board is original RusEFI hardware. This project covers only the custom
 
 ## Disclaimer
 
-This is an independent community project and is not an official RusEFI product. It is not endorsed by, affiliated with, or supported by RusEFI. Verify all connections against the supplied V2.1 pinout and the hardware documentation before applying power. The builder is responsible for safe installation and vehicle compatibility.
+This is an independent community project and is not an official RusEFI product. It is not endorsed by, affiliated with, or supported by RusEFI. Verify all connections against the supplied V2.3 wiring schematic and the hardware documentation before applying power. The builder is responsible for safe installation and vehicle compatibility.
 
 ## GitHub Pages
 
-This repository contains a static site that can be published from the repository root using **Settings → Pages → Deploy from a branch**, selecting the desired branch and the `/(root)` folder. The repository links are configured in `config.js`; the optional contact form remains inactive until a Formspree endpoint is configured.
+[Check it out](https://somahex00-web.github.io/uaEFI-56Pin-Enclosure/)

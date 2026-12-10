@@ -13,7 +13,7 @@ The enclosure adaptation and adapter PCB are separate from the original uaEFI de
 | Intended ECU board | RusEFI uaEFI |
 | Enclosure connector | 56-pin automotive ECU connector |
 | Adapter revision | V2.1 |
-| Main connector pinout | [Supplied graphical pinout](../assets/diagrams/graphical-pinout-v2.1.png) |
+| Main connector pinout | [V2.3 wiring schematic](../assets/diagrams/56Pin_wiring_schematic_V2.3.pdf) |
 | Adapter PCB illustration | [Supplied V2.1 PCB rendering](../assets/images/adapter-pcb-v2.1.png) |
 | Connector parts reference | [Molex 4.2 mm connector parts list](references/molex-connector-parts-list.pdf) |
 | Mounting | Straight Molex connectors or 2.54 mm male/female pin headers |
@@ -33,6 +33,6 @@ The adapter PCB provides access to CANH, CANL, C9 – Button3, GNDA, DC1+, DC1, 
 
 ## Documentation and availability
 
-The V2.1 graphical pinout is the authority for main connector numbering and signal names. Gerber manufacturing files are distributed separately through the [Payhip product page](https://payhip.com/b/hWNmM); they are intentionally not included in this repository.
+The V2.3 wiring schematic is the authority for main connector numbering and signal names. Gerber manufacturing files are distributed separately through the [Payhip product page](https://payhip.com/b/hWNmM); they are intentionally not included in this repository.
 
 The hardware design files are not currently released under an open-source license. Reproduction or redistribution of the adapter design requires the author's permission.
